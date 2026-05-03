@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+    <h2>Admin Panel</h2>
+    <a href="index.html">Home</a>
+    <a href="student.html">Student View</a>
+</div>
+
+<div class="main">
+
+<h1>Admin Dashboard</h1>
+
+<div class="cards">
+    <div class="card">
+        <h3>Total Students</h3>
+        <p id="totalStudents">3</p>
+    </div>
+
+    <div class="card">
+        <h3>Active Students</h3>
+        <p id="activeStudents">2</p>
+    </div>
+</div>
+
+<div class="form-box">
+<h2>Add Student</h2>
+
+<form id="studentForm">
+<input type="text" id="name" placeholder="Student Name" required>
+<input type="text" id="sid" placeholder="Student ID" required>
+<input type="text" id="course" placeholder="Course" required>
+
+<select id="status">
+<option>Active</option>
+<option>Inactive</option>
+</select>
+
+<button type="submit">Add Student</button>
+</form>
+</div>
+
+<div class="table-box">
+<h2>Student Records</h2>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>ID</th>
+<th>Course</th>
+<th>Status</th>
+<th>Delete</th>
+</tr>
+</thead>
+
+<tbody id="studentTable">
+
+<tr>
+<td>Ali</td>
+<td>101</td>
+<td>BSCS</td>
+<td>Active</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>Ahmed</td>
+<td>102</td>
+<td>BBA</td>
+<td>Inactive</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+<td>Sara</td>
+<td>103</td>
+<td>IT</td>
+<td>Active</td>
+<td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
